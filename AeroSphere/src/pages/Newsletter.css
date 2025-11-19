@@ -1,0 +1,164 @@
+.newsletter {
+  padding: 4rem 0;
+  background: #f7fafc;
+}
+
+.newsletter-content {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 3rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.newsletter-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.newsletter-header h1 {
+  color: #1a365d;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.newsletter-header p {
+  color: #718096;
+  line-height: 1.6;
+}
+
+.newsletter-form-container {
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #1a365d;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #1a365d;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: auto;
+}
+
+.checkbox-group label {
+  margin: 0;
+  font-weight: normal;
+  color: #4a5568;
+}
+
+.btn-subscribe {
+  background: #e53e3e;
+  color: #fff;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.btn-subscribe:hover:not(:disabled) {
+  background: #c53030;
+}
+
+.btn-subscribe:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.message.success {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.message.error {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.newsletter-info {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f7fafc;
+  border-radius: 5px;
+}
+
+.newsletter-info h3 {
+  color: #1a365d;
+  margin-bottom: 1rem;
+}
+
+.newsletter-info ul {
+  list-style: none;
+}
+
+.newsletter-info li {
+  padding: 0.5rem 0;
+  color: #4a5568;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.newsletter-info li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #e53e3e;
+  font-weight: bold;
+}
+
+.contact-info {
+  text-align: center;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 2rem;
+}
+
+.contact-info h3 {
+  color: #1a365d;
+  margin-bottom: 0.5rem;
+}
+
+.contact-info p {
+  color: #718096;
+  font-size: 1.2rem;
+  font-weight: 600;
+}

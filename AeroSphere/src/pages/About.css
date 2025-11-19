@@ -1,0 +1,55 @@
+.about {
+  padding: 4rem 0;
+}
+
+.about-content h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #1a365d;
+  margin-bottom: 3rem;
+}
+
+.about-sections {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-section {
+  margin-bottom: 3rem;
+}
+
+.about-section h2 {
+  color: #1a365d;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4a5568;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.value-card {
+  background: #f7fafc;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  border-left: 4px solid #e53e3e;
+}
+
+.value-card h3 {
+  color: #1a365d;
+  margin-bottom: 1rem;
+}
+
+.value-card p {
+  color: #718096;
+}
